@@ -372,3 +372,4 @@ frontend/ (React + Vite)         backend/ (FastAPI)                     AWS
 - EC2 instances are launched into the account’s default VPC with a 20 GiB encrypted root volume.
 - `privileged_key_created` flags *every* new access key (it doesn’t yet check whether the user is privileged).
 - Continuous monitoring in real AWS requires deploying the Terraform in `infra/`; the app alone detects only simulated events and events posted to `/api/alerts/`.
+# CloudTrap
