@@ -1,11 +1,5 @@
 # CloudTrap — Secure AWS Provisioning & Monitoring
 
-[![CI](https://github.com/AasthaThakker/Cloud-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/AasthaThakker/Cloud-Project/actions/workflows/ci.yml)
-[**▶ Live site**](https://cloud-project-vert.vercel.app/) · [**Source**](https://github.com/AasthaThakker/Cloud-Project)
-
-> **Live, publicly reachable:** <https://cloud-project-vert.vercel.app/>. The web app is hosted on Vercel and talks to the API on Railway (health check: <https://cloud-project-vert.vercel.app/api/health>). It uses real accounts, so you sign in with an account an administrator created; the first administrator is created with the deployment's setup code (see *Hosted with real accounts* below).>
-> A browser-only demo build (no sign-in, nothing leaves your device) also exists: see [The browser-only demo](#the-browser-only-demo).
-
 CloudTrap is a web app for creating AWS infrastructure **safely**. You fill in a short form for an S3 bucket, EC2 instance or IAM role; the app applies a hardened security baseline, **blocks dangerous choices before they reach AWS**, and keeps watching afterwards with alerts, one-click remediation and a full audit trail.
 
 > **In one sentence:** it is a guard rail between "I need a bucket / server / role" and your AWS account.
