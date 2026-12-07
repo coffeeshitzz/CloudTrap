@@ -1,0 +1,13 @@
+.git
+.github
+docs
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+backend/.env
+backend/.master.key
+backend/tests
+backend/*.db
+backend/*.db-*
+infra

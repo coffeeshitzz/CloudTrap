@@ -1,0 +1,21 @@
+# Secrets and local state
+backend/.env
+backend/.master.key
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Terraform
+infra/.terraform/
+*.tfstate*

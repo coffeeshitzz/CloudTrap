@@ -1,0 +1,23 @@
+{
+  "name": "CloudTrap — Secure AWS Provisioning",
+  "short_name": "CloudTrap",
+  "description": "Provision S3, EC2 and IAM from hardened templates, with guardrails, monitoring and one-click remediation.",
+  "id": ".",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#4f46e5",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Provision a resource", "url": "./?tab=provision", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "View alerts", "url": "./?tab=monitoring", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

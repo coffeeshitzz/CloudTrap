@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CloudTrap — Secure AWS provisioning, monitoring and remediation</title>
+  <meta name="description" content="Provision S3, EC2 and IAM from hardened security templates, block risky choices before they reach AWS, watch for weakening, and fix it in one click — verified." />
+  <meta property="og:title" content="CloudTrap — Secure AWS provisioning" />
+  <meta property="og:description" content="Create AWS infrastructure without creating security debt." />
+  <meta property="og:image" content="assets/overview.jpg" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>CloudTrap</a>
+    <nav class="links">
+      <a href="app/">Live demo</a>
+      <a href="https://cloud-project-vert.vercel.app/">Live app</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#security">Security</a>
+      <a href="#run">Run it</a>
+    </nav>
+    <a class="btn btn-dark" href="https://github.com/AasthaThakker/Cloud-Project">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      GitHub
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="pill">Secure-by-default cloud provisioning</span>
+      <h1>Create AWS infrastructure<br />without creating <span class="grad">security debt.</span></h1>
+      <p class="lead">
+        CloudTrap launches S3 buckets, EC2 instances and IAM roles from hardened templates, blocks the risky choices
+        before they reach AWS, keeps watching afterwards, and fixes problems in one click — closing an alert only when the resource is <strong>verified secure</strong>.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="app/">▶ Open the live demo</a>
+        <a class="btn btn-ghost" href="https://github.com/AasthaThakker/Cloud-Project">View the code</a>
+        <a class="btn btn-ghost" href="#run">Run it yourself</a>
+      </div>
+      <p class="demo-note">The live demo is the real interface running entirely in your browser against a <b>simulated AWS account</b> — nothing is sent anywhere and your work stays on your device.</p>
+      <figure class="browser hero-shot">
+        <div class="bar"><i></i><i></i><i></i></div>
+        <img src="assets/overview.jpg" alt="CloudTrap overview dashboard" width="1600" height="1012" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- Numbers -->
+  <section class="stats">
+    <div class="wrap grid4">
+      <div><b>32</b><span>security controls across S3, EC2 and IAM</span></div>
+      <div><b>25</b><span>risky CloudTrail events watched</span></div>
+      <div><b>10</b><span>real attacks to rehearse in the Threat Lab</span></div>
+      <div><b>222</b><span>automated tests</span></div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="wrap">
+      <h2>Everything between “I need a bucket” and “it stayed secure”</h2>
+      <p class="sub">Most cloud breaches are misconfigurations. CloudTrap makes the secure option the default, the insecure options impossible, and tells you the moment something drifts.</p>
+      <div class="cards">
+        <article class="card"><div class="ico">🛡️</div><h3>Hardened templates</h3><p>Standard, Hardened and Strict profiles for S3, EC2 and IAM. Every control is listed, locked when it must be on, with a live security score.</p></article>
+        <article class="card"><div class="ico">🚧</div><h3>Guardrails</h3><p>Public buckets, SSH open to the internet, wildcard IAM and privilege-escalation actions are hard-blocked <em>before</em> anything is created.</p></article>
+        <article class="card"><div class="ico">🔍</div><h3>Dry-run review</h3><p>See the exact configuration and the trust, permissions and boundary policies before deploying. Failed deployments roll back.</p></article>
+        <article class="card"><div class="ico">📡</div><h3>Live monitoring</h3><p>Every resource is re-checked against its secure baseline. Alerts on weakened, stopped, terminated or deleted resources — once per problem, auto-resolved when fixed.</p></article>
+        <article class="card"><div class="ico">🔔</div><h3>Alert channels</h3><p>Slack/Teams webhooks, email and SNS, with severity thresholds. Secrets are encrypted at rest; webhooks can’t reach your internal network.</p></article>
+        <article class="card"><div class="ico">🔥</div><h3>Live-fire Threat Lab</h3><p>Create a <em>real</em> vulnerability on disposable lab resources, watch it get detected, then secure it. Nothing of yours is touched.</p></article>
+        <article class="card"><div class="ico">✅</div><h3>Verified fixes</h3><p>Auto-remediate re-reads AWS and closes the alert only if the resource is actually secure. No closing alerts by hand.</p></article>
+        <article class="card"><div class="ico">🔐</div><h3>Real sign-in &amp; key vault</h3><p>Argon2 passwords, CSRF-protected sessions, roles, lockout, audit log — and AWS keys encrypted in a vault, never shown again.</p></article>
+        <article class="card"><div class="ico">📱</div><h3>Installable &amp; mobile</h3><p>A responsive PWA: sidebar on desktop, tab bar on phones, installable, with the app shell cached for instant loads.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How -->
+  <section id="how" class="section alt">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><b>1</b><div><h3>Configure</h3><p>Pick a service and a template. Only the essentials are asked; the rest is a secure default.</p></div></li>
+        <li><b>2</b><div><h3>Guardrails check</h3><p>Dangerous choices are blocked; weaker-but-allowed ones raise advisories.</p></div></li>
+        <li><b>3</b><div><h3>Review &amp; deploy</h3><p>A dry run shows exactly what will be created. On confirm, boto3 provisions it and it is tracked and audited.</p></div></li>
+        <li><b>4</b><div><h3>Monitor &amp; remediate</h3><p>The live monitor and optional CloudTrail pipeline raise alerts. One click fixes the resource — and the alert closes only after verification.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section id="screens" class="section">
+    <div class="wrap">
+      <h2>See it</h2>
+      <p class="sub">Screenshots from the dashboard.</p>
+
+      <div class="shots">
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i></div><img loading="lazy" src="assets/provision.jpg" alt="Choosing a security template" /><figcaption>Pick a security template — Standard, Hardened or Strict.</figcaption></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i></div><img loading="lazy" src="assets/controls.jpg" alt="Security controls checklist" /><figcaption>Every control, grouped, with locked ones and a live score.</figcaption></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i></div><img loading="lazy" src="assets/alerts.jpg" alt="Alert feed" /><figcaption>Alerts with Auto-remediate, Re-check and Acknowledge. They close only when verified secure.</figcaption></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i></div><img loading="lazy" src="assets/threat-lab.jpg" alt="Threat Lab" /><figcaption>The live-fire Threat Lab: real, reversible attacks on disposable lab resources.</figcaption></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i></div><img loading="lazy" src="assets/inventory.jpg" alt="Inventory" /><figcaption>Inventory with the security posture of everything provisioned.</figcaption></figure>
+        <figure class="browser"><div class="bar"><i></i><i></i><i></i></div><img loading="lazy" src="assets/settings.jpg" alt="Settings" /><figcaption>Mode, encrypted AWS access keys and alert channels.</figcaption></figure>
+      </div>
+
+      <h3 class="phones-title">…and on your phone</h3>
+      <div class="phones">
+        <figure class="phone"><img loading="lazy" src="assets/mobile-overview.jpg" alt="Overview on a phone" /></figure>
+        <figure class="phone"><img loading="lazy" src="assets/mobile-alerts.jpg" alt="Alerts on a phone" /></figure>
+        <figure class="phone"><img loading="lazy" src="assets/mobile-inventory.jpg" alt="Inventory on a phone" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security -->
+  <section id="security" class="section alt">
+    <div class="wrap two">
+      <div>
+        <h2>Built to be exposed to the internet</h2>
+        <p class="sub left">A tool that holds AWS credentials has to be hard to attack. Security is part of the product, not a footnote.</p>
+      </div>
+      <ul class="ticks">
+        <li><b>Argon2id</b> password hashing, 12-character minimum, lockout after repeated failures</li>
+        <li><b>HttpOnly, SameSite=Strict</b> session cookies, hashed server-side; CSRF token on every change</li>
+        <li><b>Roles</b> (viewer / operator / admin) enforced on every API route by the server</li>
+        <li>AWS keys <b>verified, then encrypted at rest</b> — write-only, never returned or logged</li>
+        <li>Webhook <b>SSRF protection</b>, strict CSP and security headers, no docs or error details in production</li>
+        <li><b>Full audit log</b> with real usernames for every action</li>
+        <li><b>Least-privilege</b> IAM policy for the app itself, plus a permissions boundary for every role it creates</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Run -->
+  <section id="run" class="section">
+    <div class="wrap">
+      <h2>Run it</h2>
+      <p class="sub">The <a href="app/">live demo</a> simulates AWS in your browser. To manage a real AWS account, run the full app (backend + web UI) yourself:</p>
+      <div class="two cols">
+        <div>
+          <h3>Locally</h3>
+          <pre><code>git clone https://github.com/AasthaThakker/Cloud-Project.git
+cd Cloud-Project/backend
+python -m pip install -r requirements.txt
+cp .env.example .env
+python -m uvicorn app.main:app --port 8000
+# new terminal
+cd ../frontend &amp;&amp; npm install &amp;&amp; npm run dev</code></pre>
+          <p class="note">The backend prints a one-time <b>setup code</b>; enter it in the app to create the admin account. Connect an AWS account in Settings to manage resources.</p>
+        </div>
+        <div>
+          <h3>One container</h3>
+          <pre><code>docker build -t cloud-project .
+docker run -p 8000:8000 \
+  -e ENVIRONMENT=production \
+  -e COOKIE_SECURE=false \
+  -e SETUP_CODE=choose-a-long-code \
+  cloud-project
+# open http://localhost:8000</code></pre>
+          <p class="note">The container serves the API and the web app on one port, so it runs on any container host. Put it behind HTTPS before you manage a real AWS account.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>CloudTrap · FastAPI · React · boto3 · Terraform</span>
+    <a href="https://github.com/AasthaThakker/Cloud-Project">github.com/AasthaThakker/Cloud-Project</a>
+  </div>
+</footer>
+
+</body>
+</html>

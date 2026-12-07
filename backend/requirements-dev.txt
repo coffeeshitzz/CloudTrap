@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.23.2
+httpx==0.25.2          # For testing FastAPI with TestClient
+moto[s3,ec2,iam]==4.2.12  # AWS mock library
